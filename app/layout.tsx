@@ -19,7 +19,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="ru" className="bg-background">
       <head>
-     
+     <meta name="yandex-verification" content="070afa99e9677244" />
 <script
   dangerouslySetInnerHTML={{
     __html: `
